@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+   <header>
+        <h1> Quora
+                <button id="log in">log in</button> 
+               <button id="Sign in">Sign in</button>
+           </h1>
+        <div>
+             <input type="text" placeholder="Usernam">
+               <input type="text" placeholder="Password">
+        </div>
+        <nav>
+          <ul>
+            <li> <a href="/home"> Home</a> </li>
+               <li> <a href="/Following"> Following</a> </li>
+            <li> <a href="/Answer"> Answer</a> </li>
+                <li> <a href="/Spaces"> Spaces</a> </li>
+          </ul>
+        </nav>
+        <hr>
+      </header>
+      <main>
+        <p>
+        Adam &nbsp; &nbsp;
+                  <a href="/Follow adam"> Follow/adam</a>
+                </p>  
+
+                <h3> What is the highest salary for a spacex engineer?</h3>
+              <span>
+                <button> +upvote </button>
+                <button> Answer </button>
+             </span>   
+               
+        <hr>
+        <p>
+        Bob  &nbsp; &nbsp;
+                 <a href="/Follow bob"> Follow/bob</a>
+                 </p>
+                <h3> What is the syllabus for JEE 2024?</h3>
+             <span>
+                <button> +upvote </button>
+                <button> Answer </button>
+             </span>     
+        <hr>
+        <p>
+        Catlyn &nbsp; &nbsp;
+                 <a href="/Follow catlyn"> Follow/catlyn</a>
+              </p>   
+                 <h3> Why is the sky blue?</h3>
+          <span>
+                    <button> +upvote </button>
+                <button> Answer </button>
+     </span>             
+        <hr>
+        <p>
+        Don  &nbsp; &nbsp;
+                  <a href="/Follow don"> Follow/don</a>
+              </p>    
+                 <h3> Suggest some good sci-fi shows</h3>
+          <span>
+                    <button> +upvote </button>
+                <button> Answer </button>
+         </span>
+                  
+      </main>
+</body>
+</html>

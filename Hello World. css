@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+    
+<body>
+      <header>
+   <h1> Download Starter HTML 
+       
+      <p id="a">Compulsory & Important </p>
+   </h1> 
+     
+     </header>
+     <div id="th">
+           Please use this Github link to download the starting HTML file(s) that you will need to 
+           write code in this section.
+     <br>
+          Please download files before watching the lecture.
+     </div> 
+     </main>
+     <br>
+      <hr>
+ <div id="outer">
+   <div class="iner" id="red"></div>
+    <div class="iner" id="yellow"></div>
+     <div class="iner" id="green"></div>
+</div> 
+ <br>
+  
+<div id="button">
+  <button> cilk me </button>
+</div> 
+<hr>
+ 
+<div class="card">
+<img src="man.jpg" alt="man">
+
+<div class="dece">
+   <h3>Asrar Ahmed</h3>
+   <p> Data Analyst </p>
+</div>
+</div>
+<div class="card">
+<img src="woman.jpg" alt="woman">
+
+<div class="dece">
+   <h3>Sana Aslam</h3>
+   <p> Bs IT </p>
+</div>
+</div>
+ <hr>
+  
+<div class="box">
+<div class="face">
+<div class="mouth" ></div>
+<div class="eyes">
+  <div class="left-eye" ></div>
+  <div class="right-eye" ></div> 
+</div>
+</div>
+</div>
+ <hr>
+
+<h1> Flexibal playground </h1>
+<div id="cantaner">
+   <div class="name">
+   <div style="background-color: blue;"> <b>Sana</b>  </div>
+   </div>
+   <div class="name">
+    <div style="background-color: rgb(42, 226, 26);"> <b>Asrar </b></div>
+   </div>
+    <div class="name">
+     <div style="background-color: rgb(240, 105, 43);"> <b>Ibrar</b>  </div>
+</div>
+     <div class="name">
+      <div style="background-color: rgb(255, 0, 0);"> <b>Fatima </b></div>
+</div>
+      <!-- <div class="name"> -->
+       <div id="black" style="background-color: rgb(236, 52, 236);"> <b>Bilal</b> </div>
+<!-- </div> -->
+       <div class="name">
+    <div  style="background-color: rgb(14, 14, 15);"> <b>Tasmiya</b> </div>
+    </div>
+</div> 
+ &nbsp;
+  &nbsp;
+   &nbsp;
+</body>
+</html>

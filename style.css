@@ -1,0 +1,126 @@
+  
+  
+#button{
+  height: 400px;
+  width: 400px;
+  background-color: rgb(242, 247, 242);
+  margin: 10px;
+  background-image: url("houseimage.jpg");
+
+}
+button{
+     height: 50px;
+  width: 60px;
+background-color: rgb(46, 243, 46);
+transition: 2s;
+box-shadow: black;
+border-radius: 10px;
+ /* background-image: url("houseimage.jpg"); */
+margin: 100px 100px;
+}
+button:hover{
+  background-color: rgb(15, 169, 240);
+transform: rotate(45deg) scale(1) translate(100px) skew(30deg);
+}
+.card{
+  height: 250px;
+  width: 205px;
+  border: 2px solid black ;
+ margin: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  background:cover;
+  box-shadow: 0px 4px 8px black;
+transition: 1s;
+
+}
+   .dece{
+    padding: 0px 10px;
+   }
+   img{
+       /* width: 100px; */
+       border-radius: 10px 10px 0 0;
+       background-color: aquamarine;
+       transition: 2s;
+        /* box-shadow: 0px 4px 18px black; */
+   }
+   .card:hover{
+     box-shadow: 0px 4px 18px black; 
+     /* transform: rotate(45deg) scale(1) translate(100px) skew(10deg); */
+    transform: translate(5px);
+   }
+   .face{
+       height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background-color: rgb(235, 253, 73);
+
+   }
+   .mouth{
+    height: 75px;
+    width: 200px;
+    border-radius: 0 0 50px 50px;
+    background-color: rgb(77, 54, 24);
+    position:  absolute;
+    top: 1200px;
+    left: 110px;
+   }
+   .left-eye, .right-eye{
+ height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    background-color: rgb(2, 1, 0);
+    position:  absolute;
+    top: 1050px;
+    left: 100px;
+   }
+   .right-eye{
+    left: 260px;
+   }
+   .box{
+    height: 410px;
+    width: 405px;
+    background-color: blue;
+    border: 2px solid black; 
+    padding-left: 4px;
+    padding-top: 6px;
+   
+   }
+   h1{
+    text-align: center;
+   }
+   #cantaner{
+    height: 700px;
+    width: 700px;
+    background-color: oldlace;
+    border: 2px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 4px 8px black;
+    flex-wrap: wrap;
+    /* align-items: flex-start; */
+    justify-content: flex-start;
+    align-content: flex-start;
+   }
+   #black{
+    /* align-self:flex-end; */
+    flex-basis: 400px;
+   }
+    #cantaner
+     div{
+    height: 100px;
+    width: 100px;
+    color: white;
+    text-align: center;
+    /* border-radius: 20px; */
+    box-shadow: 0px 4px 2px black; 
+    font-size: medium;
+    align-content: space-evenly;
+    }
+    .name:hover{
+       /* transform: rotate(45deg) scale(1) translate(100px) skew(10deg); */
+       box-shadow: 0px 4px 8px black; 
+       /* transition: 1s; */
+       transform: translate(2px);
+    }
